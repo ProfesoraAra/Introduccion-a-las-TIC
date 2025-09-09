@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía TIC - Áreas de Acción</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 450px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .flowchart-step {
+            border: 2px solid #00A6A6;
+            background-color: #ffffff;
+        }
+        .flowchart-arrow {
+            color: #F29F05;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <header class="bg-[#00A6A6] text-white p-6 shadow-md text-center">
+        <h1 class="text-3xl md:text-4xl font-black">Universidad Nacional Rosario Castellanos</h1>
+        <p class="text-xl md:text-2xl font-bold mt-2">Explorando las Áreas Clave de las TIC</p>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+        
+        <section id="intro" class="bg-white rounded-lg shadow-lg p-6 mb-8 text-center">
+            <h2 class="text-2xl font-bold text-[#00A6A6] mb-4">La Fuerza de las Tecnologías de la Información y Comunicación (TIC)</h2>
+            <p class="max-w-3xl mx-auto mb-6">
+                Las TIC son más que una disciplina; son el motor de la transformación digital y la columna vertebral de la economía moderna. Abarcan la creación, el procesamiento, el almacenamiento y la comunicación de la información. Su impacto se extiende al comercio electrónico, la computación en la nube y la transformación digital en diversos sectores. A continuación, exploraremos un amplio espectro de especialidades que aprenderán a dominar, incluyendo el desarrollo de software y aplicaciones, la gestión y administración de redes y sistemas, la ciberseguridad, el análisis y diseño de bases de datos, el desarrollo web y móvil, la inteligencia artificial y la gestión de proyectos tecnológicos, así como la Ingeniería de Software, todas interconectadas para ofrecerles una formación integral. 
+            </p>
+            <div class="flex justify-center mb-6">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Educaci%C3%B3n_mediante_TICs.png" alt="Ilustración de la transformación digital" class="w-full max-w-2xl rounded-lg shadow-md">
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            
+            <section id="software-dev" class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#00A6A6] mb-4">1. Desarrollo de Software y Aplicaciones</h2>
+                <p class="mb-6">
+                    Esta área es el pilar para traducir ideas en soluciones funcionales y eficientes. Cubre todo el ciclo de vida del software, desde la concepción y diseño hasta la implementación y mantenimiento. No solo se trata de escribir código, sino de dominar lenguajes de programación, frameworks y metodologías que permiten construir aplicaciones robustas, ya sean de escritorio, web o móviles. Es la habilidad de dar vida a la tecnología.
+                </p>
+                <div class="chart-container">
+                    <canvas id="languagesChart"></canvas>
+                </div>
+                <p class="mt-4 text-gray-600">Este gráfico muestra la demanda proyectada de lenguajes de programación clave para 2025. Un desarrollador versátil que conoce múltiples paradigmas tiene una ventaja competitiva significativa en el mercado laboral.</p>
+            </section>
+
+            <section id="network-mgmt" class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#00A6A6] mb-4">2. Gestión de Redes y Sistemas</h2>
+                <p class="mb-6">
+                    Esta disciplina asegura que la infraestructura tecnológica de una organización funcione sin interrupciones. Un profesional en esta área es el guardián de la conectividad, encargado de la administración de servidores, la configuración de redes, y la gestión de la computación en la nube, garantizando que todos los sistemas estén disponibles, sean seguros y escalables para satisfacer las necesidades del negocio.
+                </p>
+                <div class="flex flex-col items-center justify-center p-4">
+                    <div class="bg-gray-200 rounded-full p-4 mb-4">
+                        <span class="text-5xl">🌐</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-[#F29F05] text-white rounded-lg p-4 text-center font-bold">Servidores</div>
+                        <div class="bg-[#F29F05] text-white rounded-lg p-4 text-center font-bold">Bases de Datos</div>
+                        <div class="bg-[#F29F05] text-white rounded-lg p-4 text-center font-bold">Redes</div>
+                        <div class="bg-[#F29F05] text-white rounded-lg p-4 text-center font-bold">Nube</div>
+                    </div>
+                </div>
+                <p class="mt-4 text-gray-600 text-center">Los administradores de sistemas se aseguran de que todos los componentes de la infraestructura digital se comuniquen y operen de manera eficiente.</p>
+            </section>
+            
+            <section id="cybersecurity" class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#00A6A6] mb-4">3. Ciberseguridad</h2>
+                <p class="mb-6">
+                    En un mundo donde la información es el activo más valioso, la ciberseguridad es la disciplina dedicada a proteger la integridad, confidencialidad y disponibilidad de los datos y sistemas contra amenazas internas y externas. No se trata solo de tecnología defensiva, sino de una mentalidad estratégica, análisis de riesgos y la capacidad para anticipar y neutralizar ataques antes de que causen daño.
+                </p>
+                <div class="chart-container">
+                    <canvas id="cybersecurityChart"></canvas>
+                </div>
+                <p class="mt-4 text-gray-600">La inversión global en ciberseguridad muestra un crecimiento exponencial, reflejando la creciente criticidad de esta área y la alta demanda de profesionales especializados.</p>
+            </section>
+            
+            <section id="data-analytics" class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#00A6A6] mb-4">4. Análisis y Diseño de Bases de Datos</h2>
+                <p class="mb-6">
+                    Esta área se enfoca en la creación de estructuras eficientes para almacenar grandes volúmenes de información y en el posterior análisis de esos datos para extraer conocimiento útil. Desde el diseño de modelos de datos escalables hasta la visualización de tendencias, esta disciplina es fundamental para la toma de decisiones informadas en sectores como el comercio electrónico, la salud o la logística.
+                </p>
+                <div class="chart-container">
+                    <canvas id="dataAnalyticsChart"></canvas>
+                </div>
+                <p class="mt-4 text-gray-600">Este gráfico muestra la distribución de esfuerzo típico en un proyecto de análisis de datos. Aunque la fase de análisis es clave, la recolección y limpieza de datos son la base que asegura la calidad de los resultados.</p>
+            </section>
+
+            <section id="ai" class="bg-white rounded-lg shadow-lg p-6 lg:col-span-2">
+                <h2 class="text-2xl font-bold text-[#00A6A6] mb-4">5. Inteligencia Artificial (IA)</h2>
+                <p class="mb-6">
+                    La inteligencia artificial ya no es ciencia ficción; es una realidad que está redefiniendo industrias. Esta área se centra en el desarrollo de algoritmos y modelos que permiten a las máquinas aprender de los datos, reconocer patrones y tomar decisiones autónomas. Esto incluye subáreas como el aprendizaje automático, las redes neuronales y el procesamiento del lenguaje natural.
+                </p>
+                <div class="chart-container">
+                    <canvas id="aiChart"></canvas>
+                </div>
+                <p class="mt-4 text-gray-600">Este gráfico ilustra el porcentaje de empresas que planean adoptar IA en diferentes sectores, mostrando la amplia aplicabilidad de esta tecnología.</p>
+            </section>
+            
+            <section id="software-eng" class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#00A6A6] mb-4">6. Ingeniería de Software</h2>
+                <p class="mb-6">
+                    Mientras que el desarrollo se enfoca en el acto de codificar, la ingeniería de software es el proceso sistemático y riguroso para asegurar que un producto sea robusto, mantenible y escalable a largo plazo. Esta área aplica principios de ingeniería a todo el ciclo de vida del software, desde la definición de requisitos hasta las pruebas y el despliegue, garantizando la calidad a través de metodologías probadas como Agile.
+                </p>
+                <div class="w-full overflow-x-auto p-4">
+                    <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
+                        <div class="flowchart-step text-center p-3 rounded-lg shadow-md min-w-[120px]"><strong>Planificación</strong><p class="text-sm">Definir Requisitos</p></div>
+                        <div class="flowchart-arrow text-3xl font-bold hidden md:block">→</div>
+                        <div class="flowchart-arrow text-3xl font-bold md:hidden">↓</div>
+                        <div class="flowchart-step text-center p-3 rounded-lg shadow-md min-w-[120px]"><strong>Diseño</strong><p class="text-sm">Arquitectura y UX/UI</p></div>
+                        <div class="flowchart-arrow text-3xl font-bold hidden md:block">→</div>
+                        <div class="flowchart-arrow text-3xl font-bold md:hidden">↓</div>
+                        <div class="flowchart-step text-center p-3 rounded-lg shadow-md min-w-[120px]"><strong>Desarrollo</strong><p class="text-sm">Codificación</p></div>
+                        <div class="flowchart-arrow text-3xl font-bold hidden md:block">→</div>
+                         <div class="flowchart-arrow text-3xl font-bold md:hidden">↓</div>
+                        <div class="flowchart-step text-center p-3 rounded-lg shadow-md min-w-[120px]"><strong>Pruebas</strong><p class="text-sm">Asegurar Calidad</p></div>
+                        <div class="flowchart-arrow text-3xl font-bold hidden md:block">→</div>
+                        <div class="flowchart-arrow text-3xl font-bold md:hidden">↓</div>
+                        <div class="flowchart-step text-center p-3 rounded-lg shadow-md min-w-[120px]"><strong>Despliegue</strong><p class="text-sm">Lanzamiento</p></div>
+                    </div>
+                </div>
+                 <p class="mt-4 text-gray-600">Este es un modelo simplificado del ciclo de vida del software. Aplicar una metodología rigurosa es lo que diferencia un proyecto amateur de una solución profesional.</p>
+            </section>
+            
+            <section id="project-mgmt" class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#00A6A6] mb-4">7. Gestión de Proyectos Tecnológicos</h2>
+                <p class="mb-6">
+                    Las mejores ideas y el código más brillante pueden fracasar sin una gestión adecuada. Esta disciplina orquesta los recursos, el tiempo y el talento para llevar una iniciativa tecnológica del concepto a la realidad, cumpliendo objetivos y superando expectativas. Es aquí donde se unen la estrategia, el liderazgo y la tecnología para garantizar que cada proyecto sea un éxito.
+                </p>
+                <div class="chart-container">
+                    <canvas id="projectsChart"></canvas>
+                </div>
+                <p class="mt-4 text-gray-600">La distribución del esfuerzo varía según la complejidad del proyecto. Un buen gestor sabe asignar los recursos de manera óptima en cada fase para maximizar las probabilidades de éxito.</p>
+            </section>
+        </div>
+
+        <section id="fuentes" class="bg-white rounded-lg shadow-lg p-6 mt-8">
+            <h2 class="text-2xl font-bold text-[#00A6A6] mb-4">Fuentes de Consulta y Profundización</h2>
+            <p class="mb-6">La curiosidad es el motor del aprendizaje. Les recomiendo explorar estos recursos en español para complementar su formación:</p>
+            <ul class="list-disc list-inside space-y-3">
+                <li>Desarrollo de Software: <a href="https://developer.mozilla.org/es/" target="_blank" class="text-[#F29F05] hover:underline">MDN Web Docs</a> - Un recurso indispensable para tecnologías web, con guías y tutoriales de alta calidad.</li>
+                <li>Ciberseguridad: <a href="https://www.incibe.es/" target="_blank" class="text-[#F29F05] hover:underline">Instituto Nacional de Ciberseguridad de España (INCIBE)</a> - Ofrece noticias, guías y recursos educativos sobre seguridad digital.</li>
+                <li>Análisis de Datos y Bases de Datos: <a href="https://platzi.com/blog/bases-de-datos/" target="_blank" class="text-[#F29F05] hover:underline">Platzi Blog - Bases de Datos</a> - Artículos y guías sobre los fundamentos y herramientas de bases de datos.</li>
+                <li>Gestión de Redes y Sistemas: <a href="https://redeszone.net/" target="_blank" class="text-[#F29F05] hover:underline">RedesZone</a> - Un portal con noticias, guías y tutoriales sobre redes y sistemas.</li>
+                <li>Inteligencia Artificial: <a href="https://www.bbva.com/es/noticias/mundo/que-es-la-inteligencia-artificial/" target="_blank" class="text-[#F29F05] hover:underline">BBVA AI - Noticias y artículos</a> - Un portal que explica conceptos de IA de manera accesible.</li>
+                <li>Ingeniería de Software: <a href="https://martinfowler.com/espanol/" target="_blank" class="text-[#F29F05] hover:underline">Artículos de Martin Fowler en Español</a> - Un referente mundial en arquitectura de software y metodologías ágiles.</li>
+                <li>Gestión de Proyectos: <a href="https://www.pmi.org/latin-america" target="_blank" class="text-[#F29F05] hover:underline">Project Management Institute (PMI) Latinoamérica</a> - La organización líder en la profesión de dirección de proyectos.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-6 mt-8 bg-gray-800 text-white">
+        <p>&copy; 2025 Universidad Nacional Rosario Castellanos. Material didáctico para la Licenciatura en TIC.</p>
+    </footer>
+
+    <script>
+        const wrapLabel = (str, maxWidth = 16) => {
+            if (str.length <= maxWidth) {
+                return str;
+            }
+            const words = str.split(' ');
+            let lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).trim().length > maxWidth) {
+                    lines.push(currentLine.trim());
+                    currentLine = word;
+                } else {
+                    currentLine = (currentLine + ' ' + word).trim();
+                }
+            }
+            if (currentLine) {
+                lines.push(currentLine.trim());
+            }
+            return lines;
+        };
+        
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            } else {
+                return label;
+            }
+        };
+
+        const chartColors = ['#00A6A6', '#77D977', '#F29F05', '#F24C05', '#F2E307'];
+
+        const languagesData = {
+            labels: ['Python', 'JavaScript', 'Java', 'C#', 'TypeScript', 'Go'],
+            datasets: [{
+                label: 'Demanda de Mercado (Índice)',
+                data: [90, 88, 75, 70, 65, 50],
+                backgroundColor: '#00A6A6',
+                borderColor: '#008585',
+                borderWidth: 1
+            }]
+        };
+        new Chart(document.getElementById('languagesChart'), {
+            type: 'bar',
+            data: languagesData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                indexAxis: 'y',
+                scales: { x: { beginAtZero: true } },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: { callbacks: { title: tooltipTitleCallback } }
+                }
+            }
+        });
+
+        const cybersecurityData = {
+            labels: ['2022', '2023', '2024', '2025', '2026 (Est.)'],
+            datasets: [{
+                label: 'Inversión Global (Miles de Millones USD)',
+                data: [150, 175, 210, 250, 300],
+                fill: true,
+                backgroundColor: 'rgba(242, 159, 5, 0.2)',
+                borderColor: '#F29F05',
+                tension: 0.1
+            }]
+        };
+        new Chart(document.getElementById('cybersecurityChart'), {
+            type: 'line',
+            data: cybersecurityData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: { y: { beginAtZero: false } },
+                plugins: {
+                    legend: { display: true },
+                    tooltip: { callbacks: { title: tooltipTitleCallback } }
+                }
+            }
+        });
+
+        const dataAnalyticsData = {
+            labels: ['Recopilación y Limpieza', 'Modelado y Análisis', 'Visualización e Informe'],
+            datasets: [{
+                label: 'Distribución del Esfuerzo en Proyectos',
+                data: [40, 35, 25],
+                backgroundColor: chartColors,
+                borderColor: 'rgba(242, 227, 7, 1)',
+                borderWidth: 1
+            }]
+        };
+        new Chart(document.getElementById('dataAnalyticsChart'), {
+            type: 'bar',
+            data: dataAnalyticsData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: { y: { beginAtZero: true } },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: { callbacks: { title: tooltipTitleCallback } }
+                }
+            }
+        });
+
+        const projectsData = {
+            labels: ['Proyecto Simple', 'Proyecto Complejo'].map(l => wrapLabel(l, 20)),
+            datasets: [
+                { label: 'Planificación', data: [15, 25], backgroundColor: chartColors[0] },
+                { label: 'Ejecución', data: [60, 45], backgroundColor: chartColors[1] },
+                { label: 'Monitoreo', data: [15, 20], backgroundColor: chartColors[2] },
+                { label: 'Cierre', data: [10, 10], backgroundColor: chartColors[3] }
+            ]
+        };
+        new Chart(document.getElementById('projectsChart'), {
+            type: 'bar',
+            data: projectsData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: { x: { stacked: true }, y: { stacked: true, ticks: { callback: function(value) { return value + "%" } } } },
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback,
+                            label: function(context) {
+                                let label = context.dataset.label || '';
+                                if (label) {
+                                    label += ': ';
+                                }
+                                if (context.parsed.y !== null) {
+                                    label += context.parsed.y + '%';
+                                }
+                                return label;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        const aiData = {
+            labels: ['Finanzas', 'Manufactura', 'Salud', 'Educación', 'Retail'],
+            datasets: [{
+                label: 'Adopción de IA para 2025 (%)',
+                data: [75, 60, 85, 50, 70],
+                backgroundColor: '#77D977',
+                borderColor: '#5CB95C',
+                borderWidth: 1
+            }]
+        };
+        new Chart(document.getElementById('aiChart'), {
+            type: 'bar',
+            data: aiData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: { beginAtZero: true, max: 100, ticks: { callback: function(value) { return value + "%" } } }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: { callbacks: { title: tooltipTitleCallback } }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
